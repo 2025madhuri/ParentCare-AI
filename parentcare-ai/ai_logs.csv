@@ -1,0 +1,323 @@
+timestamp,feature,user_input,ai_response,wellbeing_score
+2026-06-17 19:57:27.618362,AI Weekly Wellbeing Summary,"      Date        Mood  Mood Score  Stress Level  Stress Balance  Sleep Quality  Sleep Score Exercise  Exercise Score Social Support  Social Score                                Stress Reasons                 Parent Goal  Wellbeing Score                                                        Parent Note
+2026-06-15  Very Happy         100             5              50              4           40       No              40             No            40                                           NaN          Feel less isolated               58                                              im not happy today \n
+2026-06-16  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                           NaN Manage daily routine better               91                                                  im happy today \n
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                 Child behaviour, Appointments               Reduce stress               60                                                                NaN
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                 Child behaviour, Appointments               Reduce stress               60                     today i feel very lonely and not a happy day\n
+2026-06-17  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                           NaN Manage daily routine better               91                                                  im happy today \n
+2026-06-17  Very Happy         100             5              50              6           60      Yes             100            Yes           100                                           NaN               Reduce stress               80     im happy today, give me some tips to spend time with my kids\n
+2026-06-17 Overwhelmed          20             4              60             10          100      Yes             100            Yes           100 Child behaviour, Work pressure, School issues Manage daily routine better               70 im happy today and i need some activites list to spend with my kid","### 1. Weekly Overview
+During the week of June 15 to June 17, the parent experienced predominantly ""Very Happy"" moods, with a consistent mood score of 100. However, there were fluctuations in stress levels, particularly on June 17, where they reported feeling ""Overwhelmed"" with a significant drop in mood score to 20. Overall, the wellbeing scores ranged from 58 to 91, indicating some variability in wellbeing throughout the week.
+
+### 2. Positive Signs
+- The parent reported feeling ""Very Happy"" on multiple days, achieving a perfect mood score of 100.
+- On days with physical activity (exercise), the exercise score was high (100), indicating successful engagement in physical health, which can enhance overall wellbeing.
+- Social support was consistently rated as high (100) on most days, suggesting a strong network available to the parent.
+
+### 3. Stress Signals
+- Stress levels fluctuated, with notable spikes, particularly on June 17 where stress levels reached 4 out of 5.
+- The parent indicated feelings of loneliness despite their overall happiness, suggesting a duality in their emotional state.
+- The ""Overwhelmed"" mood on June 17 signifies significant stress impacting their emotional wellbeing.
+
+### 4. Possible Causes
+- Stress reasons included child behavior and appointments, which may have contributed to feelings of being overwhelmed.
+- Work pressure and school issues were also mentioned, indicating multiple sources of stress that are affecting the parent's ability to manage their daily routine effectively.
+- The fluctuation in sleep quality and scores suggests that rest may not have been consistent, which can impact overall mood and stress levels.
+
+### 5. Focus Areas for Next Week
+- **Routine Management**: Establishing a structured daily routine could help alleviate some of the stress and improve overall wellbeing.
+- **Sleep Quality**: Prioritizing sleep hygiene could enhance mood stability and reduce stress levels.
+- **Engaging Activities**: Exploring activities to spend quality time with the child, addressing their expressed need for activity suggestions.
+- **Seek Support**: Continuing to leverage social support networks to combat feelings of isolation.
+
+### 6. Encouraging Message
+It's wonderful to see that you experienced such joyful moments this week! Remember that it's okay to feel a mix of emotions, and reaching out for support can make a significant difference. Focusing on your goals and finding enjoyable activities to share with your child will help you navigate through challenging times. You've got this, and brighter days are ahead!",72.9
+2026-06-17 20:04:40.885822,AI Weekly Wellbeing Summary,"      Date        Mood  Mood Score  Stress Level  Stress Balance  Sleep Quality  Sleep Score Exercise  Exercise Score Social Support  Social Score                                Stress Reasons                 Parent Goal  Wellbeing Score                                                        Parent Note
+2026-06-15  Very Happy         100             5              50              4           40       No              40             No            40                                           NaN          Feel less isolated               58                                              im not happy today \n
+2026-06-16  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                           NaN Manage daily routine better               91                                                  im happy today \n
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                 Child behaviour, Appointments               Reduce stress               60                                                                NaN
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                 Child behaviour, Appointments               Reduce stress               60                     today i feel very lonely and not a happy day\n
+2026-06-17  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                           NaN Manage daily routine better               91                                                  im happy today \n
+2026-06-17  Very Happy         100             5              50              6           60      Yes             100            Yes           100                                           NaN               Reduce stress               80     im happy today, give me some tips to spend time with my kids\n
+2026-06-17 Overwhelmed          20             4              60             10          100      Yes             100            Yes           100 Child behaviour, Work pressure, School issues Manage daily routine better               70 im happy today and i need some activites list to spend with my kid","### Weekly Wellbeing Summary
+
+#### 1. Weekly Overview
+During the past week, your wellbeing has shown a generally positive trend with consistently high mood scores, particularly on days when you felt ""Very Happy."" However, there were fluctuations in stress levels, with one day significantly dropping to an ""Overwhelmed"" mood. The overall wellbeing score varied, reflecting the ups and downs of your emotional state throughout the week.
+
+#### 2. Positive Signs
+- **Mood Consistency:** You reported feeling ""Very Happy"" multiple times throughout the week, achieving a perfect mood score of 100 on several occasions.
+- **Exercise Engagement:** You included exercise on some days, achieving a high exercise score (100), which positively impacts mood and stress levels.
+- **Social Support:** On days where you engaged socially, your social scores reached 100, indicating strong support from your network during those times.
+
+#### 3. Stress Signals
+- **Stress Levels:** Stress levels varied, with a low of 2 and a high of 5; however, you also experienced a day where you felt ""Overwhelmed,"" indicating significant stress.
+- **Mood Fluctuation:** The transition from ""Very Happy"" to ""Overwhelmed"" suggests increased emotional volatility, particularly concerning stress balance and quality of sleep.
+- **Stress Reasons:** Key stressors included child behavior, appointments, work pressure, and school issues, which are common challenges faced by parents of children with autism.
+
+#### 4. Possible Causes
+- **Child Behavior:** Regular issues related to child behavior appear to be a significant source of stress, as indicated multiple times throughout the week.
+- **Routine Management:** Managing daily routines may be challenging, especially on days with appointments or additional pressures from work and school.
+- **Social Isolation Feelings:** Notes expressing feelings of loneliness suggest that while social support is high at times, feelings of isolation may still persist.
+
+#### 5. Focus Areas for Next Week
+- **Routine Management:** Work on strategies to better manage daily routines to decrease stress and enhance your overall mood.
+- **Engage in Activities:** Plan engaging activities that you can do with your child to foster connection and reduce feelings of loneliness.
+- **Sleep Quality Improvement:** Aim to improve sleep quality since sleep scores varied; good sleep can significantly enhance mood and resilience to stress.
+
+#### 6. Encouraging Message
+Remember, it’s perfectly normal to experience ups and downs while supporting your child. Celebrate the moments of happiness and connection, and don’t hesitate to seek additional support when needed. Focus on small, manageable goals each day, and remember that you are doing the best you can for your family. You've got this!",72.9
+2026-06-17 22:11:23.987148,Personalized AI Wellbeing Advice,"
+Mood: Stressed
+Stress: 7/10
+Sleep: 8/10
+Exercise: Yes
+Social support: No
+Stress reasons: Lack of sleep, Feeling isolated, School issues
+Goal: Improve emotional wellbeing
+Note: im stressed today due to several reasons. help me with some activites
+Wellbeing score: 53/100
+Burnout risk: Medium
+","1. **Emotional Acknowledgement**  
+I can see that you’re feeling quite stressed today, and it’s completely understandable given the challenges you’re facing. Balancing the needs of your child, especially with school issues, can be incredibly overwhelming. It’s okay to feel this way, and you’re not alone in this journey. 
+
+2. **What May Be Affecting Your Wellbeing**  
+It sounds like a combination of lack of sleep, feelings of isolation, and school-related issues are contributing to your stress. These factors can significantly impact your emotional wellbeing and leave you feeling drained. Remember, it’s important to recognize these as temporary challenges that you are capable of navigating.
+
+3. **Three Practical Suggestions for Today**  
+   - **Mindful Breaks:** Take a few moments throughout the day to practice deep breathing or mindfulness. Even just five minutes can help reset your mind and reduce stress. Try focusing on your breath or listening to calming music.
+   - **Journaling:** Spend a few minutes writing down your thoughts and feelings. This can be a safe space to express your worries and can help you gain clarity on what’s bothering you the most.
+   - **Set Small, Achievable Goals:** Identify one or two small tasks you can accomplish today related to school issues. Breaking down larger problems into smaller, manageable steps can help you feel more in control.
+
+4. **Calming Activity**  
+Consider trying a guided meditation or a gentle yoga session. There are many free resources available online that can help you find a moment of peace and relaxation. Even a short session can help clear your mind and reduce stress.
+
+5. **Social or Support Suggestion**  
+Although you mentioned you didn’t have social support today, reaching out to a friend or fellow parent can be incredibly helpful. If you can, send a message or make a quick call to someone who understands your situation. Connecting with others, even for a brief chat, can alleviate feelings of isolation.
+
+6. **Encouraging Closing Message**  
+You’re doing an amazing job navigating these challenges, and it’s okay to lean on others for support. Remember, your wellbeing is just as important as your child’s. Take things one step at a time, and be gentle with yourself. You’ve got this!",53.0
+2026-06-17 22:12:41.699293,Personalized Activity Suggestions,"
+Mood: Stressed
+Stress: 7/10
+Sleep: 8/10
+Exercise: Yes
+Social support: No
+Stress reasons: Lack of sleep, Feeling isolated, School issues
+Goal: Improve emotional wellbeing
+Note: im stressed today due to several reasons. help me with some activites
+Wellbeing score: 53/100
+Burnout risk: Medium
+","Here are some realistic wellbeing activities tailored to your situation:
+
+### 1. Simple Exercise Activity: 
+**10-Minute Walk**  
+Take a brisk 10-minute walk, either around your neighborhood or in a nearby park. This can help clear your mind and boost your mood without taking much time out of your busy day.
+
+### 2. Calming Activity: 
+**Deep Breathing Exercise**  
+Spend five minutes doing deep breathing. Find a quiet spot, sit comfortably, and inhale deeply through your nose for a count of four, hold for four, and exhale slowly through your mouth for a count of four. Repeat this for several cycles to help reduce stress.
+
+### 3. Social Activity: 
+**Virtual Coffee Chat**  
+Schedule a quick 15-20 minute video call with a friend or family member. Even a brief catch-up can help alleviate feelings of isolation and strengthen your social support network.
+
+### 4. Self-Care Activity: 
+**Journaling for 5 Minutes**  
+Take five minutes to write down your thoughts and feelings. Focus on what’s been stressing you out and try to list three things you’re grateful for. This can help you gain perspective and improve your emotional wellbeing.
+
+Incorporating these activities into your routine can help provide a sense of balance and support as you navigate your stressors.",53.0
+2026-06-17 22:13:59.725174,AI Weekly Wellbeing Summary,"      Date        Mood  Mood Score  Stress Level  Stress Balance  Sleep Quality  Sleep Score Exercise  Exercise Score Social Support  Social Score                                 Stress Reasons                 Parent Goal  Wellbeing Score                                                           Parent Note
+2026-06-16  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                            NaN Manage daily routine better               91                                                     im happy today \n
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                  Child behaviour, Appointments               Reduce stress               60                                                                   NaN
+2026-06-17  Very Happy         100             4              60              4           40       No              40             No            40                  Child behaviour, Appointments               Reduce stress               60                        today i feel very lonely and not a happy day\n
+2026-06-17  Very Happy         100             2              80              8           80      Yes             100            Yes           100                                            NaN Manage daily routine better               91                                                     im happy today \n
+2026-06-17  Very Happy         100             5              50              6           60      Yes             100            Yes           100                                            NaN               Reduce stress               80        im happy today, give me some tips to spend time with my kids\n
+2026-06-17 Overwhelmed          20             4              60             10          100      Yes             100            Yes           100  Child behaviour, Work pressure, School issues Manage daily routine better               70    im happy today and i need some activites list to spend with my kid
+2026-06-17    Stressed          35             7              30              8           80      Yes             100             No            40 Lack of sleep, Feeling isolated, School issues Improve emotional wellbeing               53 im stressed today due to several reasons. help me with some activites","### Weekly Wellbeing Summary
+
+1. **Weekly Overview**:
+   This week has shown a mix of high mood scores, with multiple entries indicating ""Very Happy"" feelings. However, there were notable fluctuations in stress levels, particularly on June 17th, leading to a range of wellbeing scores. The overall wellbeing scores varied from 53 to 100, indicating both highs and lows throughout the week.
+
+2. **Positive Signs**:
+   - On June 16th, the mood was consistently rated as ""Very Happy"" with a perfect mood score of 100, and a strong sleep quality score of 8.
+   - Exercise was engaged in on multiple days, with exercise scores reaching 100, contributing positively to mood and overall wellbeing.
+   - Social support was also reported as strong, with scores of 100 for social interactions on several occasions.
+
+3. **Stress Signals**:
+   - The day with the highest stress levels was June 17th, with multiple entries showing high stress (up to 7) and feelings of being overwhelmed and stressed.
+   - The wellbeing scores on June 17th dropped significantly, indicating a struggle with emotional wellbeing, particularly as scores dipped to 53.
+
+4. **Possible Causes**:
+   - Stress reasons cited included child behavior, appointments, work pressure, and school issues, suggesting that external responsibilities and challenges significantly impacted emotional states.
+   - Feelings of isolation and lack of sleep were also mentioned, contributing to lower scores on stress balance and emotional wellbeing.
+
+5. **Focus Areas for Next Week**:
+   - **Stress Management**: Prioritize strategies to manage stress, particularly related to child behavior and external obligations.
+   - **Social Connection**: Increase social support interactions to combat feelings of loneliness reported on June 17th.
+   - **Routine Management**: Work on managing daily routines to create a more stable environment for both the parent and child, which may help alleviate some stressors.
+
+6. **Encouraging Message**:
+   Remember, it’s okay to have ups and downs. Embrace the happy moments and reach out for support during the challenging ones. You are doing an amazing job navigating these complexities, and prioritizing both your wellbeing and your child's will lead to positive outcomes. Keep focusing on those joyful activities and connections as they are vital to your journey!",72.1
+2026-06-19 15:53:08.878644,Personalized AI Wellbeing Advice,"
+Mood: Stressed
+Stress: 8/10
+Sleep: 4/10
+Exercise: No
+Social support: No
+Stress reasons: Child behaviour, Work pressure, Lack of sleep
+Goal: Reduce stress
+Note: Im stressed out today and need some kind of suggestions to get relaxed for myself. 
+
+
+Wellbeing score: 34/100
+Burnout risk: Medium
+","**1. Emotional Acknowledgement**  
+I can sense that you’re feeling really overwhelmed right now, and it’s completely understandable given everything on your plate. Managing child behavior alongside work pressure and sleep deprivation can be incredibly taxing. Your feelings are valid, and it’s okay to seek a moment of relief.
+
+**2. What May Be Affecting Your Wellbeing**  
+It looks like you're juggling multiple stressors, from your child’s behavior to the demands of work, all compounded by a lack of sleep. These factors can really wear you down and affect your overall wellbeing. It’s important to recognize how these elements are influencing your emotional and physical state.
+
+**3. Three Practical Suggestions for Today**  
+- **Set a Timer for Breaks:** Dedicate short, focused breaks during your day. Even 5-10 minutes can be rejuvenating. Use this time to step away from work or parenting tasks and take a few deep breaths. 
+- **Prioritize a Relaxing Activity:** Choose one small activity that brings you joy, whether it’s reading a few pages of a book, listening to your favorite music, or enjoying a warm cup of tea. 
+- **Create a Calm Space:** If possible, designate a small area in your home where you can retreat for a few moments of peace. A cozy chair with a blanket or a spot by a window can work wonders for your mood.
+
+**4. Calming Activity**  
+Try a simple mindfulness exercise. Sit comfortably, close your eyes, and take a deep breath in through your nose, holding it for a moment, then exhale slowly through your mouth. Repeat this for a few minutes. This can help center your thoughts and reduce stress.
+
+**5. Social or Support Suggestion**  
+Reach out to a friend or family member, even if it’s just a quick text to share how you’re feeling. Sometimes, just talking to someone who understands can lighten the emotional load. If you're comfortable, consider connecting with local support groups for parents of children with autism, as they can provide valuable understanding and encouragement.
+
+**6. Encouraging Closing Message**  
+You are doing an amazing job, even when it feels hard. Remember to be kind to yourself and take the time you need to recharge. It’s okay to ask for help—you're not alone in this. Take small steps today, and know that tomorrow can bring new opportunities for peace and connection. You’ve got this!",34.0
+2026-06-19 15:53:56.878856,Personalized AI Wellbeing Advice,"
+Mood: Stressed
+Stress: 8/10
+Sleep: 4/10
+Exercise: No
+Social support: No
+Stress reasons: Child behaviour, Work pressure, Lack of sleep
+Goal: Reduce stress
+Note: Im stressed out today and need some kind of suggestions to get relaxed for myself. 
+
+
+Wellbeing score: 34/100
+Burnout risk: Medium
+","**1. Emotional Acknowledgement**  
+I can hear how overwhelming things feel for you right now. It’s completely understandable to feel stressed when you're navigating child behavior, work pressures, and a lack of sleep all at once. Your feelings are valid, and it’s okay to seek ways to find some peace amidst the chaos.
+
+**2. What May Be Affecting Your Wellbeing**  
+It sounds like several factors are contributing to your high stress level. The challenges that come with caring for a child with autism can be demanding, especially when combined with work pressures and insufficient rest. When our sleep quality drops, it can significantly impact our mood and ability to cope with stress.
+
+**3. Three Practical Suggestions for Today**  
+- **Take Short Breaks:** Throughout your day, try to carve out just 5-10 minutes for yourself. Step outside for fresh air, listen to calming music, or enjoy a warm cup of tea. These little moments can help break the cycle of stress.
+- **Mindful Breathing:** Spend a few minutes practicing deep breathing. Inhale deeply for a count of four, hold for four, and exhale slowly for a count of six. This can help ground you and reduce immediate feelings of stress.
+- **Set Boundaries:** If possible, identify one task at work or home that you can postpone or delegate. Reducing your to-do list, even slightly, can relieve some pressure and create space for self-care.
+
+**4. Calming Activity**  
+Consider engaging in a gentle stretching routine or a short yoga session. You can find guided videos online that are specifically designed for relaxation. This can help release tension in your body and promote a sense of calm.
+
+**5. Social or Support Suggestion**  
+If you feel comfortable, reach out to a friend or family member today, even if just for a quick chat. Sharing your feelings can lighten the emotional load. If there's a local support group for parents of children with autism, consider looking into it for future connection and understanding.
+
+**6. Encouraging Closing Message**  
+Remember, you're doing the best you can in a challenging situation, and it’s okay to seek support. Taking small steps towards self-care can make a big difference. You are not alone in this journey, and every effort you make for yourself is a step towards a healthier you. Take care of yourself today!",34.0
+2026-06-19 16:50:44.234989,Personalized AI Wellbeing Advice,"
+Mood: Stressed
+Stress: 8/10
+Sleep: 4/10
+Exercise: No
+Social support: No
+Stress reasons: Child behaviour, Work pressure, Lack of sleep
+Goal: Reduce stress
+Note: Im stressed out today and need some kind of suggestions to get relaxed for myself. 
+
+
+Wellbeing score: 34/100
+Burnout risk: Medium
+","### 1. Emotional Acknowledgement
+It’s completely understandable to feel stressed, especially when juggling the challenges of your child’s behavior, work pressures, and lack of sleep. You’re doing your best in a demanding situation, and it’s okay to feel overwhelmed at times. 
+
+### 2. What May Be Affecting Your Wellbeing
+Your current stress level is notably high, and the combination of factors like your child’s behavior, work obligations, and insufficient rest can profoundly impact your overall wellbeing. It’s important to recognize that these stressors can create a cycle that makes it harder to find moments for yourself, which is essential for your mental and emotional health.
+
+### 3. Three Practical Suggestions for Today
+1. **Mini Breaks**: Schedule short, 5-10 minute breaks throughout your day. Use this time to step away from work, take deep breaths, or stretch. Even a brief pause can help refresh your mind.
+   
+2. **Mindful Breathing**: When you feel the stress rising, try deep breathing exercises. Inhale for a count of four, hold for four, and exhale for four. Repeat this a few times to help calm your nervous system.
+
+3. **Gentle Movement**: If possible, engage in light physical activity, even if it’s just a short walk outside. Fresh air and a change of scenery can do wonders for your mood.
+
+### 4. Calming Activity
+Consider setting aside 10-15 minutes today for a calming activity that you enjoy. This could be listening to soothing music, practicing gentle yoga, or even enjoying a warm cup of herbal tea while you sit quietly. Focus on the experience and allow yourself to unwind.
+
+### 5. Social or Support Suggestion
+While social support may feel distant right now, consider reaching out to a friend or family member for a brief chat, even if it’s just to share how you’re feeling. Sometimes, just talking it out can lighten the load. If you have local support groups or online communities for parents of children with autism, they can also be a great source of understanding and encouragement.
+
+### 6. Encouraging Closing Message
+Remember, it’s okay to seek help and take time for yourself. You’re not alone in this journey, and every small step you take toward reducing stress is a positive one. Be gentle with yourself today—your wellbeing matters, and you deserve to feel supported. You’ve got this!",34.0
+2026-06-19 16:51:47.885561,Personalized Activity Suggestions,"
+Mood: Stressed
+Stress: 8/10
+Sleep: 4/10
+Exercise: No
+Social support: No
+Stress reasons: Child behaviour, Work pressure, Lack of sleep
+Goal: Reduce stress
+Note: Im stressed out today and need some kind of suggestions to get relaxed for myself. 
+
+
+Wellbeing score: 34/100
+Burnout risk: Medium
+","Absolutely! Here are some realistic wellbeing activities tailored for your situation:
+
+### 1. Simple Exercise Activity: 
+**10-Minute Walk**  
+Take a brief 10-minute walk outside or around your home. Focus on your breathing and the rhythm of your steps. This can help clear your mind and elevate your mood without requiring much time or effort.
+
+### 2. Calming Activity: 
+**Deep Breathing Exercise**  
+Set aside 5 minutes to practice deep breathing. Sit or lie down comfortably, close your eyes, and take a deep breath in through your nose for a count of four, hold for four, and then exhale slowly through your mouth for a count of six. Repeat this cycle a few times to help calm your nerves.
+
+### 3. Social Activity: 
+**Reach Out for a Quick Chat**  
+Text or call a friend or family member for a brief 5-10 minute chat. You don’t have to dive into deep conversations; just a light catch-up can help you feel connected and supported.
+
+### 4. Self-Care Activity: 
+**Mindful Moment**  
+Take a few minutes to indulge in a small self-care ritual. This could be enjoying a cup of herbal tea or spending 5 minutes in silence with your favorite calming music. Focus on the taste, smell, or sounds to ground yourself in the moment.
+
+These activities are designed to fit into your busy schedule and can help you manage stress effectively. Remember, even small actions can make a big difference!",34.0
+2026-06-19 16:53:15.324805,AI Weekly Wellbeing Summary,"      Date       Mood  Mood Score  Stress Level  Stress Balance  Sleep Quality  Sleep Score Exercise  Exercise Score Social Support  Social Score                                Stress Reasons                 Parent Goal  Wellbeing Score                                                                             Parent Note
+2026-06-17 Very Happy         100             5              50              6           60      Yes             100            Yes           100                                           NaN               Reduce stress               80                          im happy today, give me some tips to spend time with my kids\n
+2026-06-17 Very Happy         100             2              80              8           80      Yes             100            Yes           100                                           NaN Manage daily routine better               91                                                                       im happy today \n
+2026-06-17 Very Happy         100             4              60              4           40       No              40             No            40                 Child behaviour, Appointments               Reduce stress               60                                          today i feel very lonely and not a happy day\n
+2026-06-19 Very Happy         100             3              70              5           50      Yes             100            Yes           100                               Child behaviour               Reduce stress               82                                                       im happy today with reduce stress
+2026-06-19 Very Happy         100             3              70              5           50      Yes             100            Yes           100                               Child behaviour               Reduce stress               82                                                       im happy today with reduce stress
+2026-06-19   Stressed          35             8              20              4           40       No              40             No            40 Child behaviour, Work pressure, Lack of sleep               Reduce stress               34 Im stressed out today and need some kind of suggestions to get relaxed for myself. \n\n
+2026-06-19   Stressed          35             8              20              4           40       No              40             No            40 Child behaviour, Work pressure, Lack of sleep               Reduce stress               34 Im stressed out today and need some kind of suggestions to get relaxed for myself. \n\n","### Weekly Wellbeing Summary
+
+**1. Weekly Overview:**
+This week has shown a fluctuating wellbeing status, with a notable presence of both high and low mood scores. Overall, you experienced moments of happiness, particularly on the 17th and 19th of June, but also faced significant stress, particularly on the 19th, with feelings of loneliness and overwhelm.
+
+**2. Positive Signs:**
+- **Mood Consistency:** You reported a ""Very Happy"" mood on multiple days, with a consistent mood score of 100, indicating moments of joy and contentment.
+- **Exercise Participation:** You engaged in exercise on several occasions, scoring 100 for exercise, which is a strong indicator of proactive wellbeing.
+- **Social Support:** You received positive social support, scoring 100, which suggests that you have a strong network to rely on when needed.
+
+**3. Stress Signals:**
+- **High Stress Levels:** On the 19th, your stress levels peaked with a score of 8, indicating significant stress. The stress balance score also dropped to 20, suggesting that stress was becoming overwhelming.
+- **Low Sleep Quality:** Sleep quality ratings were lower on days with higher stress, reflecting possible sleep disturbances related to stress factors.
+
+**4. Possible Causes:**
+- **Child Behavior:** Consistent mention of child behavior as a stress reason indicates that challenges related to parenting may be a significant factor in your stress levels.
+- **Work Pressure:** You noted work pressure as a contributing factor to your stress, which may be compounding your feelings of being overwhelmed.
+- **Lack of Sleep:** Sleep quality was rated lower during high-stress periods, which can create a cycle of fatigue and increased stress.
+
+**5. Focus Areas for Next Week:**
+- **Stress Management Strategies:** Implement relaxation techniques or self-care practices to help manage stress levels.
+- **Sleep Improvement:** Prioritize sleep hygiene to enhance sleep quality, which may help alleviate stress and improve overall mood.
+- **Child Behavior Strategies:** Explore parenting techniques or resources that may help address child behavior challenges, potentially reducing stress.
+
+**6. Encouraging Message:**
+You've shown resilience this week by maintaining joyful moments amidst challenges. Remember, it’s okay to seek help and take breaks. Focus on small wins and don’t hesitate to lean on your support network. You’re doing your best, and each step forward counts!",66.1

@@ -1,0 +1,8 @@
+
+```txt
+streamlit
+pandas
+openai
+python-dotenv
+fpdf
+langsmith

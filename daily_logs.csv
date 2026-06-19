@@ -1,0 +1,5 @@
+date,child_mood,parent_mood,sleep_hours,appointments,stress_level
+2026-06-15,neutral,happy,8,4,High
+2026-06-15,restless,happy,8,0,Low
+2026-06-15,calm,tired,3,3,High
+2026-06-15,restless,tired,4,4,High

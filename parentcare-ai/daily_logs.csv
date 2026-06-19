@@ -1,0 +1,11 @@
+date,child_mood,parent_mood,sleep_hours,appointments,stress_level,energy_level,support_type,available_time,wellbeing_score,wellbeing_status
+2026-06-15,calm,happy,3,2,High,,,,,
+2026-06-15,restless,tired,6,3,High,,,,,
+2026-06-15,neutral,okay,5,2,High,,,,,
+2026-06-15,calm,happy,8,4,High,,,,,
+2026-06-15,calm,happy,8,1,Low,,,,,
+2026-06-15,calm,happy,8,1,Low,,,,,
+2026-06-15,calm,okay,6,1,Medium,,,,,
+2026-06-17,,happy,7,3,High,5.0,Calming Activity,30 minutes,70.0,Moderate
+2026-06-17,,happy,7,5,High,5.0,Stress Management,10 minutes,70.0,Moderate
+2026-06-17,,happy,7,3,High,5.0,Exercise,30 minutes,70.0,Moderate
